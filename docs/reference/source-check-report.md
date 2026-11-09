@@ -4,7 +4,7 @@ description: "OpenAI 官方資料來源自動檢查報告，記錄官方連結�
 
 # 官方資料自動檢查報告
 
-最後自動檢查日期：2026-11-02。
+最後自動檢查日期：2026-11-09。
 
 > 這份報告只代表官方連結可訪問與內容指紋是否變化，不代表文章內容已完成人工核對。文章內的「官方資料最後核對日期」仍需人工確認後再更新。
 
@@ -12,8 +12,8 @@ description: "OpenAI 官方資料來源自動檢查報告，記錄官方連結�
 
 | 狀態 | 數量 |
 | --- | ---: |
-| 正常 | 10 |
-| 受保護 | 10 |
+| 正常 | 12 |
+| 受保護 | 8 |
 | 需人工核對 | 15 |
 | 錯誤 | 0 |
 
@@ -47,8 +47,8 @@ description: "OpenAI 官方資料來源自動檢查報告，記錄官方連結�
 
 | 狀態 | 來源 | HTTP | 最後人工核對 | 使用頁面 |
 | --- | --- | ---: | --- | --- |
-| 受保護 | [ChatGPT Codex Cloud](https://chatgpt.com/codex/cloud) | 403 (Cloudflare challenge，需用瀏覽器人工核對內容。) | 2026-05-27 | `docs/guide/01-app-installation.md`<br>`docs/guide/17-cloud-ide-app.md` |
-| 受保護 | [ChatGPT pricing](https://chatgpt.com/pricing/) | 403 (Cloudflare challenge，需用瀏覽器人工核對內容。) | 2026-05-27 | `docs/guide/02-subscribe-plus.md` |
+| 正常 | [ChatGPT Codex Cloud](https://chatgpt.com/codex/cloud) | 200 | 2026-05-27 | `docs/guide/01-app-installation.md`<br>`docs/guide/17-cloud-ide-app.md` |
+| 正常 | [ChatGPT pricing](https://chatgpt.com/pricing/) | 200 | 2026-05-27 | `docs/guide/02-subscribe-plus.md` |
 | 需人工核對 | [Codex docs home](https://developers.openai.com/codex/) | 200 | 2026-05-27 | `docs/reference/index.md`<br>`docs/platform/index.md`<br>`docs/platform/app.md`<br>`docs/platform/cloud.md`<br>`docs/platform/ide.md`<br>`docs/configuration/index.md`<br>`docs/configuration/mcp-skills-subagents.md`<br>`docs/configuration/security-admin.md` |
 | 需人工核對 | [Codex agent approvals and security](https://developers.openai.com/codex/agent-approvals-security) | 200 | 2026-05-27 | `docs/reference/index.md`<br>`docs/platform/app.md`<br>`docs/guide/03-app-overview.md`<br>`docs/guide/13-cli-first-run.md`<br>`docs/configuration/index.md`<br>`docs/configuration/security-admin.md` |
 | 需人工核對 | [Codex App docs](https://developers.openai.com/codex/app) | 200 | 2026-05-27 | `docs/reference/index.md`<br>`docs/platform/app.md`<br>`docs/guide/03-app-overview.md` |
