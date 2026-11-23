@@ -4,7 +4,7 @@ description: "OpenAI 官方資料來源自動檢查報告，記錄官方連結�
 
 # 官方資料自動檢查報告
 
-最後自動檢查日期：2026-11-16。
+最後自動檢查日期：2026-11-23。
 
 > 這份報告只代表官方連結可訪問與內容指紋是否變化，不代表文章內容已完成人工核對。文章內的「官方資料最後核對日期」仍需人工確認後再更新。
 
@@ -12,9 +12,9 @@ description: "OpenAI 官方資料來源自動檢查報告，記錄官方連結�
 
 | 狀態 | 數量 |
 | --- | ---: |
-| 正常 | 10 |
-| 受保護 | 8 |
-| 需人工核對 | 17 |
+| 正常 | 17 |
+| 受保護 | 0 |
+| 需人工核對 | 18 |
 | 錯誤 | 0 |
 
 ## 需人工核對
@@ -35,6 +35,7 @@ description: "OpenAI 官方資料來源自動檢查報告，記錄官方連結�
 - [Codex skills](https://developers.openai.com/codex/skills)：內容 hash 和上次檢查不同，請人工打開原文核對。
 - [Codex use cases](https://developers.openai.com/codex/use-cases/)：內容 hash 和上次檢查不同，請人工打開原文核對。
 - [openai/codex repository](https://github.com/openai/codex)：內容 hash 和上次檢查不同，請人工打開原文核對。
+- [Introducing the Codex app](https://openai.com/index/introducing-the-codex-app/)：內容 hash 和上次檢查不同，請人工打開原文核對。
 - [Codex platform docs](https://platform.openai.com/docs/codex)：內容 hash 和上次檢查不同，請人工打開原文核對。
 
 ## 錯誤項目
@@ -75,12 +76,12 @@ description: "OpenAI 官方資料來源自動檢查報告，記錄官方連結�
 | 正常 | [openai/codex sandbox docs](https://github.com/openai/codex/blob/main/docs/sandbox.md) | 200 | 2026-05-27 | `docs/reference/index.md`<br>`docs/guide/16-sandbox-approvals.md`<br>`docs/configuration/security-admin.md` |
 | 正常 | [openai/codex skills docs](https://github.com/openai/codex/blob/main/docs/skills.md) | 200 | 2026-05-27 | `docs/reference/index.md`<br>`docs/configuration/mcp-skills-subagents.md` |
 | 正常 | [openai/codex slash commands docs](https://github.com/openai/codex/blob/main/docs/slash_commands.md) | 200 | 2026-05-27 | `docs/reference/index.md`<br>`docs/platform/cli.md`<br>`docs/configuration/cli-options.md` |
-| 受保護 | [OpenAI Codex CLI getting started](https://help.openai.com/en/articles/11096431-openai-codex-cli-getting-started) | 403 (Cloudflare challenge，需用瀏覽器人工核對內容。) | 2026-05-27 | `README.md`<br>`docs/reference/index.md`<br>`docs/guide/08-permissions.md`<br>`docs/guide/12-cli-installation.md` |
-| 受保護 | [Codex in ChatGPT Help Center](https://help.openai.com/en/articles/11369540-codex-in-chatgpt) | 403 (Cloudflare challenge，需用瀏覽器人工核對內容。) | 2026-05-27 | `README.md`<br>`docs/reference/index.md`<br>`docs/platform/index.md`<br>`docs/platform/chatgpt.md`<br>`docs/platform/cloud.md`<br>`docs/guide/12-cli-installation.md` |
-| 受保護 | [Using Codex with your ChatGPT plan](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan) | 403 (Cloudflare challenge，需用瀏覽器人工核對內容。) | 2026-05-27 | `docs/guide/02-subscribe-plus.md`<br>`docs/guide/08-permissions.md`<br>`docs/guide/09-skills-plugins.md`<br>`docs/guide/10-automation.md`<br>`docs/recipes/chrome-browser-plugin.md`<br>`docs/recipes/credits.md` |
-| 受保護 | [OpenAI Codex product page](https://openai.com/codex/) | 403 (Cloudflare challenge，需用瀏覽器人工核對內容。) | 2026-05-27 | `README.md`<br>`docs/reference/index.md`<br>`docs/platform/index.md`<br>`docs/platform/chatgpt.md`<br>`docs/platform/ide.md`<br>`docs/guide/01-app-installation.md` |
-| 受保護 | [Introducing Codex](https://openai.com/index/introducing-codex/) | 403 (Cloudflare challenge，需用瀏覽器人工核對內容。) | 2026-05-27 | `docs/reference/index.md`<br>`docs/platform/cloud.md` |
-| 受保護 | [Introducing the Codex app](https://openai.com/index/introducing-the-codex-app/) | 403 (Cloudflare challenge，需用瀏覽器人工核對內容。) | 2026-05-27 | `docs/reference/index.md`<br>`docs/platform/app.md` |
-| 受保護 | [Unrolling the Codex agent loop](https://openai.com/index/unrolling-the-codex-agent-loop/) | 403 (Cloudflare challenge，需用瀏覽器人工核對內容。) | 2026-05-27 | `docs/reference/index.md` |
-| 受保護 | [Work with Codex from anywhere](https://openai.com/index/work-with-codex-from-anywhere/) | 403 (Cloudflare challenge，需用瀏覽器人工核對內容。) | 2026-05-27 | `docs/reference/index.md`<br>`docs/guide/04-mobile-control-desktop.md` |
+| 正常 | [OpenAI Codex CLI getting started](https://help.openai.com/en/articles/11096431-openai-codex-cli-getting-started) | 200 | 2026-05-27 | `README.md`<br>`docs/reference/index.md`<br>`docs/guide/08-permissions.md`<br>`docs/guide/12-cli-installation.md` |
+| 正常 | [Codex in ChatGPT Help Center](https://help.openai.com/en/articles/11369540-codex-in-chatgpt) | 200 | 2026-05-27 | `README.md`<br>`docs/reference/index.md`<br>`docs/platform/index.md`<br>`docs/platform/chatgpt.md`<br>`docs/platform/cloud.md`<br>`docs/guide/12-cli-installation.md` |
+| 正常 | [Using Codex with your ChatGPT plan](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan) | 200 | 2026-05-27 | `docs/guide/02-subscribe-plus.md`<br>`docs/guide/08-permissions.md`<br>`docs/guide/09-skills-plugins.md`<br>`docs/guide/10-automation.md`<br>`docs/recipes/chrome-browser-plugin.md`<br>`docs/recipes/credits.md` |
+| 正常 | [OpenAI Codex product page](https://openai.com/codex/) | 200 | 2026-05-27 | `README.md`<br>`docs/reference/index.md`<br>`docs/platform/index.md`<br>`docs/platform/chatgpt.md`<br>`docs/platform/ide.md`<br>`docs/guide/01-app-installation.md` |
+| 正常 | [Introducing Codex](https://openai.com/index/introducing-codex/) | 200 | 2026-05-27 | `docs/reference/index.md`<br>`docs/platform/cloud.md` |
+| 需人工核對 | [Introducing the Codex app](https://openai.com/index/introducing-the-codex-app/) | 200 | 2026-05-27 | `docs/reference/index.md`<br>`docs/platform/app.md` |
+| 正常 | [Unrolling the Codex agent loop](https://openai.com/index/unrolling-the-codex-agent-loop/) | 200 | 2026-05-27 | `docs/reference/index.md` |
+| 正常 | [Work with Codex from anywhere](https://openai.com/index/work-with-codex-from-anywhere/) | 200 | 2026-05-27 | `docs/reference/index.md`<br>`docs/guide/04-mobile-control-desktop.md` |
 | 需人工核對 | [Codex platform docs](https://platform.openai.com/docs/codex) | 200 | 2026-05-27 | `README.md`<br>`docs/reference/index.md`<br>`docs/platform/chatgpt.md`<br>`docs/platform/cloud.md` |
